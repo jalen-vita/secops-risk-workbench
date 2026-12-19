@@ -6,6 +6,8 @@ The app runs in the browser. I can filter a synthetic alert queue, paste logs in
 
 All hosts, users, and IP addresses in this repo are synthetic. I use RFC 5737 documentation ranges (`192.0.2.0/24`, `198.51.100.0/24`, `203.0.113.0/24`) and private lab ranges such as `10.10.0.0/16`.
 
+**Live demo:** [https://jalen-vita.github.io/secops-risk-workbench/](https://jalen-vita.github.io/secops-risk-workbench/)
+
 ## Workbench overview
 
 | Area | What I can do there |
